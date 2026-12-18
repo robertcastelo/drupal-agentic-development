@@ -26,6 +26,6 @@ services:
       com.ddev.approot: ${DDEV_APPROOT}
 
     x-ddev:
-      describe-info: "OpenChamber v2.6.0"
+      describe-info: "OpenChamber v2.10.2"
 
     restart: "no"

@@ -4,11 +4,11 @@
 # the OpenChamber web UI can be rebuilt on any machine with the same result.
 #
 # Usage: .ddev/openchamber/build.sh          # builds the pinned tag
-#        OPENCHAMBER_TAG=v2.6.0 .ddev/openchamber/build.sh
+#        OPENCHAMBER_TAG=v2.10.2 .ddev/openchamber/build.sh
 #        .ddev/openchamber/build.sh --if-needed  # skip if image already at tag
 set -euo pipefail
 
-TAG="${OPENCHAMBER_TAG:-v2.6.0}"
+TAG="${OPENCHAMBER_TAG:-v2.10.2}"
 REPO="https://github.com/openchamber/openchamber.git"
 
 # The image is labelled with its source tag so existing installs rebuild
